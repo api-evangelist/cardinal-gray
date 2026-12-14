@@ -65,4 +65,124 @@
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
 Cardinal Gray is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://www.cardinalgray.com/
+
+**Areas:** auto loans · originations · servicing · titling · electronic signature · lien release
+
+## Cardinal Gray on APIs.io
+
+Everything profiled for Cardinal Gray is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cardinal-gray/](https://apis.io/providers/cardinal-gray/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Cardinal Gray API](https://apis.io/apis/cardinal-gray/cardinal-gray-api/) — Cardinal Gray API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-13); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Cardinal Gray Webhooks](https://apis.io/asyncapis/cardinal-gray/cardinal-gray-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [DeleteTitleIdResponse](https://apis.io/schemas/cardinal-gray/cardinal-gray-delete-title-id-response/)
+- [PatchTitleIdResponse](https://apis.io/schemas/cardinal-gray/cardinal-gray-patch-title-id-response/)
+- [PostTitleIdDataRequest](https://apis.io/schemas/cardinal-gray/cardinal-gray-post-title-id-data-request/)
+- [PostTitleIdFeesResponse](https://apis.io/schemas/cardinal-gray/cardinal-gray-post-title-id-fees-response/)
+- [PostTitleIdSignRequest](https://apis.io/schemas/cardinal-gray/cardinal-gray-post-title-id-sign-request/)
+- [PostTitleIdSignResponse](https://apis.io/schemas/cardinal-gray/cardinal-gray-post-title-id-sign-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Cardinal Gray Context](https://apis.io/jsonld/cardinal-gray/cardinal-gray-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Cardinal Gray API Rules](https://apis.io/rules/cardinal-gray/cardinal-gray-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Cardinal Gray Domain Security](https://apis.io/security/cardinal-gray/cardinal-gray-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.cardinalgray.com/)
+- [Documentation](https://dev.cardinalgray.com/)
+- [API reference](https://docs.cardinalgray.com/changelog)
+- [Privacy policy](https://www.cardinalgray.com/privacy)
+- [GitHub](https://github.com/cardinalgray)
+
+## API Evangelist rating
+
+**Kin Score 38.4** — thin · rubric 0.35.0 · scored 2026-12-13
+
+| Facet | Score |
+|---|---|
+| Discoverability | 53.6 |
+| Contract quality | 64.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 26.2 |
+| Developer ergonomics | 16.3 |
+| Access clarity | 8.5 |
+
+**Agent readiness 31.9** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 8.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/cardinal-gray/](https://apis.io/providers/cardinal-gray/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Cardinal Gray: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/cardinal-gray/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
